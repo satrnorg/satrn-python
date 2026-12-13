@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satrn"
+dynamic = ["version"]
+description = "Python client for the public SATRN AI Agent Security Dashboard API"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["satrn", "cybersecurity", "ai-security", "telemetry"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://satrn.org/"
+Documentation = "https://satrn.org/dashboard/data/"
+Source = "https://github.com/satrnorg/satrn-python"
+
+[project.scripts]
+satrn = "satrn.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "satrn.__version__"}
